@@ -4,7 +4,7 @@ image:
   repository: sarona/go-web-app
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "35461014437"
+  tag: "35598711538"
 
 ingress:
   enabled: false
