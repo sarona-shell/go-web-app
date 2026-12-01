@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: go-web-app
-        image: sarona/go-web-app:{{.Values.image.tag}}
+        image: sarona/go-web-app:{{ .Values.image.tag }}
         ports:
         - containerPort: 8080
